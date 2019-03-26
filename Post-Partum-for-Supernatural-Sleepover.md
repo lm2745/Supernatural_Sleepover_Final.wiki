@@ -8,11 +8,12 @@ After testing this, we determined that the game would end too quickly if players
 
 3 things that went right
 
-Didn't overscope
-Came to a consensus about how we wanted each part of the game
-Played to everyone's strengths
+* Didn't overscope
+* Came to a consensus about how we wanted each part of the game
+* Played to everyone's strengths
+
 3 things that went wrong
 
-Github complications
-Underestimated how big a task file integration was
-Lazy code to get things working for playtesting that just stuck and wasn't fixed for a long time
+* Github complications
+* Underestimated how big a task file integration was
+* Lazy code to get things working for playtesting that just stuck and wasn't fixed for a long time
